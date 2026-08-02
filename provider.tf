@@ -7,12 +7,7 @@ terraform {
       version = "=4.80.0"
     }
   }
-  backend "azurerm" {
-    resource_group_name  = "qa"
-    storage_account_name = "qaprod1234"
-    container_name       = "tfstate"
-    key                  = "VM1.tfstate"
-  }
+ 
 }
 # Configure the Microsoft Azure Provider
 provider "azurerm" {
