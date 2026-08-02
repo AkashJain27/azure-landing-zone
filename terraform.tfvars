@@ -1,18 +1,18 @@
 rg ={
-    rg1 = {
+    rg8 = {
       name     = "PREPROD1"
       location = "centralindia"
     }
-    rg2 = {
+    rg7 = {
       name     = "PREPROD211"
       location = "centralindia"
     }
-    rg3 = {
+    rg6 = {
       name     = "PREPRaOD211"
       location = "centralindia"
     }
-       rg4 = {
-      name     = "2wwPREPRaOD211"
+       rg5 = {
+      name     = "2wwPREPRaODqq211"
       location = "centralindia"
     }
   }
