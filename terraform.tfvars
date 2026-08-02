@@ -11,4 +11,8 @@ rg ={
       name     = "PREPRaOD211"
       location = "centralindia"
     }
+       rg4 = {
+      name     = "2wwPREPRaOD211"
+      location = "centralindia"
+    }
   }
